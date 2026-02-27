@@ -1,0 +1,4 @@
+name: YetAnotherJoinLeaveMessenger
+version: '1.0'
+main: org.jacklak.YetAnotherJoinLeaveMessenger
+api-version: '1.21'

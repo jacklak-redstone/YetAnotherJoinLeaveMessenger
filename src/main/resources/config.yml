@@ -1,0 +1,7 @@
+motd: |
+  <gold>Hello,</gold> <red><player></red><gold>!
+  It is <blue><timestamp></blue> UTC.
+  There are <blue><player_count></blue><gray>/</gray><blue><max_players></blue> player(s) online.
+join_messages: "<yellow><player> joined the game"
+leave_messages: "<yellow><player> left the game"
+first_join_messages: "<yellow><player> joined the game for the first time"
